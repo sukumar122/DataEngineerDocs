@@ -11,21 +11,15 @@ This project publishes the Markdown documentation in `docs/` as a browser-based 
 
 ## 2. Configure GitHub Pages
 
-Open `docusaurus.config.js` and replace:
-
-- `YOUR_GITHUB_USERNAME` with your GitHub username or organization.
-- `YOUR_REPOSITORY_NAME` with the repository name.
-
-For a project repository, use:
-
+This repository is configured for `sukumar122/DataEngineerDocs`:
 ```js
-url: 'https://YOUR_GITHUB_USERNAME.github.io',
-baseUrl: '/YOUR_REPOSITORY_NAME/',
-organizationName: 'YOUR_GITHUB_USERNAME',
-projectName: 'YOUR_REPOSITORY_NAME',
+url: 'https://sukumar122.github.io',
+baseUrl: '/DataEngineerDocs/',
+organizationName: 'sukumar122',
+projectName: 'DataEngineerDocs',
 ```
 
-If the repository itself is named `YOUR_GITHUB_USERNAME.github.io`, set `baseUrl: '/'`.
+If you fork this project, update these values in `docusaurus.config.js` to match your GitHub account and repository. For a user/organization site repository named `<owner>.github.io`, set `baseUrl: '/'`.
 
 ## 3. Install and run locally
 
@@ -55,9 +49,9 @@ The generated static website is placed in `build/`.
 4. Push to `main`. The workflow at `.github/workflows/deploy.yml` builds and deploys the site.
 5. Check the **Actions** tab for deployment status.
 
-The website URL will be:
+The website URL is:
 
-`https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME/`
+`https://sukumar122.github.io/DataEngineerDocs/`
 
 ## 6. Updating documentation
 

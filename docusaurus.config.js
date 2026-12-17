@@ -1,18 +1,14 @@
-// IMPORTANT: Replace the four GitHub values below before deploying.
 const config = {
   title: 'Company Documentation',
   tagline: 'Developer onboarding, technology guides, projects and team knowledge',
   favicon: 'img/favicon.ico',
 
-  // Example: https://sukumar0123.github.io
-  url: 'https://YOUR_GITHUB_USERNAME.github.io',
+  url: 'https://sukumar122.github.io',
 
-  // Example: /company-documentation/
-  // Use '/' only for a repository named YOUR_GITHUB_USERNAME.github.io
-  baseUrl: '/YOUR_REPOSITORY_NAME/',
+  baseUrl: '/DataEngineerDocs/',
 
-  organizationName: 'YOUR_GITHUB_USERNAME',
-  projectName: 'YOUR_REPOSITORY_NAME',
+  organizationName: 'sukumar122',
+  projectName: 'DataEngineerDocs',
 
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
