@@ -1,0 +1,17 @@
+/**
+ * Company documentation theme adjustments.
+ */
+:root {
+  --ifm-color-primary: #2457a7;
+  --ifm-color-primary-dark: #204d96;
+  --ifm-color-primary-darker: #1e498e;
+  --ifm-color-primary-darkest: #193c75;
+  --ifm-color-primary-light: #2e67bd;
+  --ifm-color-primary-lighter: #356fc5;
+  --ifm-color-primary-lightest: #5688d0;
+}
+
+.markdown img {
+  max-width: 100%;
+  height: auto;
+}
