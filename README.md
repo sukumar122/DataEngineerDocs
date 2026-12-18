@@ -53,7 +53,11 @@ The website URL is:
 
 `https://sukumar122.github.io/DataEngineerDocs/`
 
-## 6. Updating documentation
+## 6. Deploying to Vercel
+
+Import this repository into Vercel and use the default build command, `npm run build`, with `build` as the output directory. The Docusaurus configuration detects Vercel automatically and uses `/` as the base URL; GitHub Pages continues to use `/DataEngineerDocs/`.
+
+## 7. Updating documentation
 
 Edit or add `.md` files inside `docs/`. Keep images in their existing relative folders so Markdown image links continue to work. Commit and push to `main`; GitHub Actions republishes the site automatically.
 

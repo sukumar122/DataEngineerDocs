@@ -1,11 +1,14 @@
+const isVercel = process.env.VERCEL === '1';
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+
 const config = {
   title: 'Company Documentation',
   tagline: 'Developer onboarding, technology guides, projects and team knowledge',
   favicon: 'img/favicon.ico',
 
-  url: 'https://sukumar122.github.io',
+  url: isVercel && vercelUrl ? `https://${vercelUrl}` : 'https://sukumar122.github.io',
 
-  baseUrl: '/DataEngineerDocs/',
+  baseUrl: isVercel ? '/' : '/DataEngineerDocs/',
 
   organizationName: 'sukumar122',
   projectName: 'DataEngineerDocs',
